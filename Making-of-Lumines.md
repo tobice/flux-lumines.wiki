@@ -844,7 +844,7 @@ document.getElementById('listen').onclick = () => {
 };
 ```
 
-And that's it.
+And that's it. You can check out the result on this [video](https://www.youtube.com/watch?v=C4sE17kK2iM). There are apparently performance limits as the 3rd and 4th instance showed lots of glitches. The video was made with an older version of this demo which contained a bug and the synchronization wasn't perfect. The current version (which you can [try out](https://github.com/tobice/flux-lumines-demos#sockets)) performs better. 
 
 ## The conclusion
 
