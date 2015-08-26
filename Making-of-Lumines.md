@@ -1,5 +1,3 @@
-# Making of Lumines
-
 As Lumines is not a typical React application (and I also tried some of the latest trends 
 and tools, like using the global immutable state), I ran into various issues and challenges. I'll
 try to cover the most interesting ones in the following text.
