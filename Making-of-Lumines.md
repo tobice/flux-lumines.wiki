@@ -28,7 +28,7 @@ The following text is about this game which means that I'll be quite often refer
 components and entities. To give you a better idea of what names are used, here is a simple 
 scheme of the user interface.
 
-[![User Interface Scheme](./ui-scheme.png)](./ui-scheme.png)
+[![User Interface Scheme](https://raw.githubusercontent.com/tobice/flux-lumines/master/img/ui-scheme.png)](https://raw.githubusercontent.com/tobice/flux-lumines/master/img/ui-scheme.png)
 
 ## The Flux
 
@@ -134,7 +134,7 @@ a single store. A typical example is the `ScanLineStore` that represents the sca
 an idea of which stores exist in the game and what they are responsible for, here is a simple 
 schema.
 
-[![Store Scheme](./store-scheme.png)](./store-scheme.png)
+[![Store Scheme](https://raw.githubusercontent.com/tobice/flux-lumines/master/img/store-scheme.png)](https://raw.githubusercontent.com/tobice/flux-lumines/master/img/store-scheme.png)
 
 Not all stores are on the scheme (their presence wouldn't make much sense). Those are 
 `ConfigStore` (holds current game's configuration), `GravityStore` (current gravity affecting the 
