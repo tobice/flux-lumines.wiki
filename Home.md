@@ -1,1 +1,1 @@
-Welcome to the flux-lumines wiki!
+[[Read about how Lumines was made.|Making-of-Lumines]]
